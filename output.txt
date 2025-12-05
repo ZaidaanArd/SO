@@ -1,0 +1,2 @@
+ -> Ini adalah Parent Process (PID saya: 1402), Child saya punya PID: 1403
+ -> Ini adalah Child Process (PID saya: 1403)
